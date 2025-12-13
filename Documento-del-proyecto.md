@@ -52,18 +52,34 @@ los totales, poner cuántos se han hecho de cada grado de dificultad
 entre paréntesis.</li>
 </ul>
 
-## Integración con otros equipos
+# Integración con otros equipos
 
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+Durante el desarrollo del proyecto se ha llevado a cabo una integración activa con otros equipos de trabajo, con el objetivo de fomentar la coherencia funcional del sistema, la reutilización de trabajo y la alineación en criterios de calidad, especialmente en lo relativo a Working Items (WI) y pruebas asociadas.
 
-<ul>
-<li>
-<a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
-<li>
-<a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
-<li>
-<a href="https://github.com/nombredeusuariodegithub">Nombre-del-equipo</a>: breve descripción de la integración</li>
-</ul>
+## [Weather-Hub-2](https://github.com/weather-hub/weather-hub-2)
+
+### Descripción de la integración
+
+El equipo **weather-hub-1** (nuestro equipo) ha mantenido una integración directa y continua con el equipo **weather-hub-2**. Esta integración se ha basado en el intercambio y compartición de Working Items (WI) entre ambos equipos.
+
+Ambos grupos han trabajado sobre un conjunto común de WI, lo que ha implicado que:
+
+- Los requisitos funcionales definidos en los WI fueran compartidos y entendidos de forma homogénea por ambos equipos.
+- Los criterios de aceptación y los escenarios de uso estuvieran alineados.
+- Los tests asociados a dichos WI fueran también compartidos, reutilizados o adaptados entre ambos repositorios, garantizando así un nivel de calidad consistente en las distintas implementaciones.
+
+### Motivo de la integración
+
+El principal motivo de esta integración ha sido **ampliar las funcionalidades de Weather Hub** mediante una colaboración estrecha entre equipos, asegurando a su vez la coherencia funcional y de calidad entre las distintas partes del sistema desarrolladas por equipos diferentes, evitando duplicidades, divergencias en los requisitos y discrepancias en el comportamiento esperado.
+### Lugar en el que se ha dado la integración
+
+La integración se ha materializado principalmente en:
+
+- La definición y seguimiento de los **Working Items compartidos**.
+- El uso coordinado de los **repositorios Git** y sus respectivas **issues**.
+- La alineación en los **tests automatizados**, de manera que un WI validado por un equipo pudiera ser considerado válido también para el otro.
+
+Esta forma de trabajo ha permitido una **colaboración efectiva entre equipos**, favoreciendo una visión global del sistema y facilitando la integración futura de componentes en un entorno común de producción.
 
  ##  Resumen ejecutivo (800 palabras aproximadamente)
 
