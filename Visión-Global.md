@@ -86,7 +86,7 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 1.  **Gestión:** Se crea una Issue tipo `Bug` con label `fix` y `low`. Se mueve a **In Progress**.
 2.  **Rama:** Se crea la rama `task/correcion-titulo-home`.
 3.  **Cambio y Validación Local:**
-      * Se corrige el texto en el archivo `[NOMBRE_ARCHIVO_HTML/JSX]`.
+      * Se corrige el texto en el archivo `base_template.html`.
       * Al intentar hacer commit, el sistema de **pre-commit** configurado verifica que no haya errores de sintaxis.
       * Commit: `fix: corregir typo en título principal`.
 4.  **Validación CI:**
