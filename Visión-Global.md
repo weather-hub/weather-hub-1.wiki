@@ -35,13 +35,13 @@ Hemos orquestado un ecosistema de herramientas que automatizan la calidad del c�
 | Herramienta                 | Función en el Proyecto                                                                                     |
 | :-------------------------- | :--------------------------------------------------------------------------------------------------------- |
 | **Git & GitHub**            | Repositorio central y gestión de issues.                                                                   |
-| **Script de Configuración** | Script `[NOMBRE_DEL_SCRIPT]` que instala y configura automáticamente los hooks de git.                     |
+| **Script de Configuración** | Script `setup_hooks.sh` que instala y configura automáticamente los hooks de git.                     |
 | **Pre-commit Hooks**        | Ejecución local de linters y formateadores antes de cada commit. Validación de mensajes de commit. Ejecución de tests                                           |
-| **GitHub Actions**          | CI en la nube. Ejecución de workflows específicos: `[NOMBRE_WORKFLOW_TESTS]`, `[NOMBRE_WORKFLOW_LINTERS]`. |
+| **GitHub Actions**          | CI en la nube. Ejecución de workflows específicos: `Advanced Docker Build Workflow`, `Commits Syntax Checker`, `Python Lint`,`Pytest`, `Notificación de Push al Equipo`, `Release Automática`, `Despliegue en Render`  . |
 | **Render**                  | Despliegue automático tras la detección de tags de versión.                                                |
 
 > Para detalles sobre cómo ejecutar el script de configuración y preparar el entorno, consulte:
-> 👉 **[6. Entorno de Desarrollo e Instalación](https://www.google.com/search?q=./entorno-desarrollo.md)**
+> 👉 **[6. Entorno de Desarrollo e Instalación](./Entorno De Desarrollo)**
 
 ## 5.3. Estrategia de Ramas y Ciclo de Vida del Código
 
@@ -50,9 +50,10 @@ El equipo utiliza una política de ramas basada en `trunk` con ramas de corta du
 ### 5.3.1. Política de Branching
 
   * **Rama Principal:** `trunk`.
-  * **Ramas de Trabajo:** Deben crearse siempre desde `trunk` y seguir la nomenclatura estricta:
+  * **Ramas de Trabajo:** Deben crearse siempre desde `trunk` y seguir la nomenclatura estricta (fallaría cualquier intento de mergear a la rama trunk si no se siguieran esos nombres debido a la protección de ramas):
       * `feature/nombre-descriptivo-tarea`
       * `task/nombre-descriptivo-tarea`
+
 
 ### 5.3.2. Flujo de Trabajo Detallado (Workflow)
 
@@ -63,8 +64,8 @@ El equipo utiliza una política de ramas basada en `trunk` con ramas de corta du
       * Se usan **Conventional Commits** (`feat:`, `fix:`).
 3.  **Validación Remota:**
       * Se hace push de la rama (`feature/...`) al repositorio remoto.
-      * Esto dispara automáticamente los **GitHub Actions** definidos: `[NOMBRE_DEL_ACTION_1]` y `[NOMBRE_DEL_ACTION_2]`.
-      * **Regla de Oro:** Solo si los Actions pasan en verde en la rama remota, se procede al siguiente paso.
+      * Esto dispara automáticamente los **GitHub Actions** definidos: `Advanced Docker Build Workflow`, `Commits Syntax Checker`, `Python Lint`,`Pytest`.
+      * **Regla de Oro:** Solo si los Actions pasan en verde en la rama remota, se procede al siguiente paso. Existe una validación de ramas que prohibe merges a la rama Trunk si no pasan los checks.
 4.  **Merge Local:**
       * El desarrollador vuelve a la rama `trunk` en su máquina.
       * Realiza el merge de la rama de desarrollo: `git merge feature/...`.
@@ -97,7 +98,7 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 
 > El paso a paso técnico de este ejemplo, incluyendo los comandos de consola exactos para el merge y la verificación de los actions, se detalla en:
 >
-> 🚀 **[7. Ejercicio de Propuesta de Cambio](https://www.google.com/search?q=./ejercicio-propuesta-cambio.md)**
+> 🚀 **[7. Ejercicio de Propuesta de Cambio](./Ejercicio Propuesta De Cambio)**
 
 ## 5.5. Conclusiones del Proceso
 
