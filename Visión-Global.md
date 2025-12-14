@@ -41,7 +41,7 @@ Hemos orquestado un ecosistema de herramientas que automatizan la calidad del c�
 | **Render**                  | Despliegue automático tras la detección de tags de versión.                                                |
 
 > Para detalles sobre cómo ejecutar el script de configuración y preparar el entorno, consulte:
-> 👉 **[6. Entorno de Desarrollo e Instalación](./Entorno De Desarrollo)**
+> 👉 **[6. Entorno de Desarrollo e Instalación](https://github.com/weather-hub/weather-hub-1/wiki/Entorno-De-Desarrollo)**
 
 ## 5.3. Estrategia de Ramas y Ciclo de Vida del Código
 
