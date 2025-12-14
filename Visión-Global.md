@@ -98,7 +98,7 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 
 > El paso a paso técnico de este ejemplo, incluyendo los comandos de consola exactos para el merge y la verificación de los actions, se detalla en:
 >
-> 🚀 **[7. Ejercicio de Propuesta de Cambio](./Ejercicio Propuesta De Cambio)**
+> 🚀 **[7. Ejercicio de Propuesta de Cambio](https://github.com/weather-hub/weather-hub-1/wiki/Ejercicio-De-Propuesta-De-Cambio)**
 
 ## 5.5. Conclusiones del Proceso
 
