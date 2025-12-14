@@ -35,7 +35,7 @@ Para consultar la síntesis del trabajo realizado y los datos fundamentales del 
 
 Para consultar la explicación funcional y arquitectónica del sistema, así como los componentes técnicos y su relación con otros subsistemas, acceda al siguiente documento:
 
-👉 **[Ir a la Descripción del Sistema](./Descripci%C3%B3n_Del_Sistema.md)**
+👉 **[Ir a la Descripción del Sistema](./Descripci%C3%B3n_Del_Sistema)**
 
 -----
 
@@ -43,19 +43,19 @@ Para consultar la explicación funcional y arquitectónica del sistema, así com
 
 Para consultar la metodología, el ciclo de vida, las herramientas de gestión de la configuración utilizadas y la política de ramas, acceda al siguiente documento:
 
-👉 **[Ir a Visión Global](./Vision_Global.md)**
+👉 **[Ir a Visión Global](./Vision_Global)**
 
 Este apartado incluye a su vez los detalles específicos sobre:
 
 ### 3.1. Entorno de Desarrollo
 
 Manual de instalación, versiones y scripts de automatización:
-👉 **[Ir al Entorno de Desarrollo](./Entorno_De_Desarrollo.md)**
+👉 **[Ir al Entorno de Desarrollo](./Entorno_De_Desarrollo)**
 
 ### 3.2. Ejercicio de Propuesta de Cambio
 
 Ejemplo práctico paso a paso del ciclo de vida de una tarea:
-👉 **[Ir al Ejercicio de Propuesta de Cambio](./Ejercicio_Propuesta_De_Cambio.md)**
+👉 **[Ir al Ejercicio de Propuesta de Cambio](./Ejercicio_Propuesta_De_Cambio)**
 
 -----
 
