@@ -11,8 +11,9 @@ El desarrollo se centraliza en GitHub, donde se gestiona la trazabilidad complet
 
 Ningún cambio se realiza en el código sin una **Issue** asociada. Utilizamos las Templates configuradas en el repositorio para categorizar el trabajo:
 
-  * **Bug Report:** Para reportar errores y comportamientos inesperados.
-  * **Feature Request:** Para nuevas funcionalidades.
+  * **Planned Work Template:** Para crear issues de trabajo planificado.
+  * **Unplanned Work Template:** Para nuevas issues de trabajo no planificado.
+  * **Test Work Item:** Para crear issues de trabajo de testing.
 
 Para la organización, aplicamos una taxonomía estricta de **Labels** (Etiquetas) y Tipos:
 
@@ -35,7 +36,7 @@ Hemos orquestado un ecosistema de herramientas que automatizan la calidad del c�
 | :-------------------------- | :--------------------------------------------------------------------------------------------------------- |
 | **Git & GitHub**            | Repositorio central y gestión de issues.                                                                   |
 | **Script de Configuración** | Script `[NOMBRE_DEL_SCRIPT]` que instala y configura automáticamente los hooks de git.                     |
-| **Pre-commit Hooks**        | Ejecución local de linters y formateadores antes de cada commit.                                           |
+| **Pre-commit Hooks**        | Ejecución local de linters y formateadores antes de cada commit. Validación de mensajes de commit. Ejecución de tests                                           |
 | **GitHub Actions**          | CI en la nube. Ejecución de workflows específicos: `[NOMBRE_WORKFLOW_TESTS]`, `[NOMBRE_WORKFLOW_LINTERS]`. |
 | **Render**                  | Despliegue automático tras la detección de tags de versión.                                                |
 
