@@ -1,5 +1,13 @@
 <p align="center">
-  <img src="https://github.com/weather-hub/weather-hub-1/raw/main/app/static/img/logos/logo-weather.png" alt="Weather-Hub logo" width="320"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://github.com/weather-hub/weather-hub-1/raw/main/app/static/img/logos/logo-weather-dark.png?raw=1">
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://github.com/weather-hub/weather-hub-1/raw/main/app/static/img/logos/logo-weather.png?raw=1">
+    <img alt="Weather-Hub logo"
+         src="https://github.com/weather-hub/weather-hub-1/raw/main/app/static/img/logos/logo-weather.png?raw=1"
+         width="320">
+  </picture>
 </p>
 
 <p align="center">
