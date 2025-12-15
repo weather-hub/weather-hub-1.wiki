@@ -41,17 +41,19 @@ A continuación, se presentan las métricas de esfuerzo y resultados del equipo.
 
 | Miembro del equipo      | Horas   | Commits | LoC     | Test    | Issues  | Work Item           | Dificultad         |
 | :---------------------- | :------ | :------ | :------ | :------ | :------ | :------------------ | :----------------- |
-| **[Apellidos, Nombre]** | HH      | XX      | YY      | ZZ      | II      | [Descripción breve] | H/M/L              |
-| **[Apellidos, Nombre]** | HH      | XX      | YY      | ZZ      | II      | [Descripción breve] | H/M/L              |
-| **[Apellidos, Nombre]** | HH      | XX      | YY      | ZZ      | II      | [Descripción breve] | H/M/L              |
-| **[Apellidos, Nombre]** | HH      | XX      | YY      | ZZ      | II      | [Descripción breve] | H/M/L              |
-| **TOTAL**               | **tHH** | **tXX** | **tYY** | **tZZ** | **tII** | -                   | **H(X)/M(Y)/L(Z)** |
+| **Cardesa, Juan** | 50     |    18   | 807      | ZZ      | II      | [Descripción breve] | L              |
+| **Gómez, Oscar** | 50      | 20      | 5972      | ZZ      | II      | [Descripción breve] | H              |
+| **Castilla, Alejandro** | 50      | 28      | 1004      | ZZ      | II      | [Descripción breve] | H/M/L              |
+| **Regidor, Miguel** | 50      | 28      | 2094      | ZZ      | II      | [Descripción breve] | H/M/L              |
+| **Mir, Miguel** | 50      | 51      | 851    |       | II      | [Descripción breve] | H/M/L              |
+| **Martinez, Ignacio** | 50      | 17      | 824    | ZZ      | II      | [Descripción breve] | H/M/L              |
+| **TOTAL**               | **250** | **10728** | **tYY** | **tZZ** | **tII** | -                   | **H(X)/M(Y)/L(Z)** |
 
 **Leyenda:**
 
   * **Horas:** Número de horas empleadas en el proyecto.
   * **Commits:** Solo commits hechos por miembros del equipo (excluye previos).
-  * **LoC:** Líneas de código producidas por el equipo.
+  * **LoC:** Líneas de código PYTHON producidas por el equipo.
   * **Test:** Tests nuevos realizados por el equipo.
   * **Issues:** Issues gestionadas por el equipo.
   * **Work Item:** Principal WI del que se ha hecho cargo el miembro.
