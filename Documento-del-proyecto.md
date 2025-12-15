@@ -41,12 +41,12 @@ A continuación, se presentan las métricas de esfuerzo y resultados del equipo.
 
 | Miembro del equipo      | Horas   | Commits | LoC     | Test    | Issues  | Work Item           | Dificultad         |
 | :---------------------- | :------ | :------ | :------ | :------ | :------ | :------------------ | :----------------- |
-| **Cardesa, Juan** | 50     |    18   | 807      | ZZ      | #34, #29, #25, #28, #58, #30, #12, #4       | #77 (admin roles)  |  M              |
-| **Gómez, Oscar** | 50      | 20      | 5972      | ZZ      |    #49, #46, #47, #50, #51   | #89 (Two-factor authentication) | H              |
-| **Castilla, Alejandro** | 50      | 28      | 1004      | ZZ      | #6, #15, #14, #17, #20, #31, #33, #38, #39, #40, #45, #48      | #83 (advanced search) | M             |
-| **Regidor, Miguel** | 50      | 28      | 2094      | ZZ      |   #37, #36, #43, #42, #24, #32, #23, #11    | #86 (Viewing versions of a dataset) | H            |
+| **Cardesa, Juan** | 50     |    18   | 807      | 18      | #34, #29, #25, #28, #58, #30, #12, #4       | #77 (admin roles)  |  M              |
+| **Gómez, Oscar** | 50      | 20      | 5972      | 42      |    #49, #46, #47, #50, #51   | #89 (Two-factor authentication) | H              |
+| **Castilla, Alejandro** | 50      | 28      | 1004      | 27      | #6, #15, #14, #17, #20, #31, #33, #38, #39, #40, #45, #48      | #83 (advanced search) | M             |
+| **Regidor, Miguel** | 50      | 28      | 2094      | 35      |   #37, #36, #43, #42, #24, #32, #23, #11    | #86 (Viewing versions of a dataset) | H            |
 | **Mir, Miguel** | 50      | 51      | 851    |   8    |   #19, #59, #56, #57, #61, #54, #52, #55, #18, #2, #1    | #104 (WI-newdataset) | H             |
-| **Martinez, Ignacio** | 50      | 17      | 824    | ZZ      | #53, #35, #9, #10, #26, #27     | #101 (comments on datasets), #90 (rate limiting on login) | L, L            |
+| **Martinez, Ignacio** | 50      | 17      | 824    | 13      | #53, #35, #9, #10, #26, #27     | #101 (comments on datasets), #90 (rate limiting on login) | L, L            |
 | **TOTAL**               | **250** | **10728** | **11,552** | **tZZ** | **52** | -                   | **H(3)/M(2)/L(2)** |
 
 **Leyenda:**
