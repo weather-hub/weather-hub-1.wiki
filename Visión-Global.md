@@ -41,7 +41,7 @@ Hemos orquestado un ecosistema de herramientas que automatizan la calidad del c�
 | **Render**                  | Despliegue automático tras la detección de tags de versión.                                                |
 
 > Para detalles sobre cómo ejecutar el script de configuración y preparar el entorno, consulte:
-> 👉 **[6. Entorno de Desarrollo e Instalación](https://github.com/weather-hub/weather-hub-1/wiki/Entorno-De-Desarrollo)**
+>  **[ Entorno de Desarrollo e Instalación](https://github.com/weather-hub/weather-hub-1/wiki/Entorno-De-Desarrollo)**
 
 ##  Estrategia de Ramas y Ciclo de Vida del Código
 
@@ -99,7 +99,7 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 
 > El paso a paso técnico de este ejemplo, incluyendo los comandos de consola exactos para el merge y la verificación de los actions, se detalla en:
 >
-> 🚀 **[7. Ejercicio de Propuesta de Cambio](https://github.com/weather-hub/weather-hub-1/wiki/Ejercicio-De-Propuesta-De-Cambio)**
+> **[ Ejercicio de Propuesta de Cambio](https://github.com/weather-hub/weather-hub-1/wiki/Ejercicio-De-Propuesta-De-Cambio)**
 
 ## Paso a Producción:
 
