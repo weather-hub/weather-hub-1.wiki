@@ -106,14 +106,18 @@ Cada versión se almacena como una entidad diferenciada, vinculada al dataset or
 
 ### 4.3 Búsqueda Avanzada de Datasets
 
-Weather-Hub implementa un sistema de búsqueda avanzada que permite localizar datasets utilizando múltiples criterios combinables, entre ellos:
+Weather-Hub incorpora un mecanismo de **búsqueda avanzada de datasets** diseñado para facilitar la localización eficiente de información dentro de catálogos extensos. Este sistema permite a los usuarios combinar distintos criterios de filtrado, proporcionando resultados precisos y adaptados a sus necesidades.
 
-- Texto libre para encontrar el dataset deseado por su título, , descripción o autor.
-- Tipo o categoría de la publicación.
-- Etiquetas o palabras clave.
-- Rangos de fechas.
+Los criterios de búsqueda disponibles incluyen:
 
-Esta funcionalidad mejora significativamente la usabilidad del sistema, permitiendo a los usuarios encontrar información relevante incluso en catálogos de gran tamaño.
+- **Búsqueda por texto libre**, que permite localizar datasets a partir de coincidencias en el título, la descripción, los autores o su afiliación.
+- **Tipo o categoría de publicación**, con el fin de restringir los resultados a un ámbito concreto.
+- **Etiquetas asociadas**, que facilitan la clasificación semántica y la recuperación temática de los datasets.
+- **Rangos de fechas**, utilizados para filtrar los datasets según su fecha de creación.
+- **Opciones de ordenación**, que permiten presentar los resultados priorizando los datasets más recientes o los más antiguos, según la preferencia del usuario.
+
+Gracias a esta funcionalidad, el sistema mejora notablemente su usabilidad y capacidad de exploración, permitiendo un acceso ágil y preciso a la información incluso cuando el volumen de datos es elevado.
+
 
 ---
 
