@@ -138,6 +138,7 @@ Weather-Hub incorpora la funcionalidad de **comentarios sobre datasets**, lo que
 - Facilitar la colaboración y el intercambio de conocimiento.
 - Proporcionar feedback a los autores de los datos.
 
+Cada comentario, para que sea visible por todos los usuarios, deberá ser aceptado por el autor del dataset, también podra ser rechazado.
 Esta característica refuerza el enfoque colaborativo de la plataforma y fomenta la mejora continua de los datasets publicados.
 
 ---
