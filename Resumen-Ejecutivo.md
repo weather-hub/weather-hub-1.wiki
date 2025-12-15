@@ -178,4 +178,4 @@ Weather-Hub es una plataforma **sólida, extensible y bien estructurada** para l
 - Prácticas de calidad de software.
 
 El proyecto establece una **base técnica robusta**, preparada tanto para su uso en **contextos académicos y científicos** como para futuras ampliaciones orientadas al **análisis avanzado de datos climáticos**.
-```
+
