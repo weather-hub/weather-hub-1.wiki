@@ -14,13 +14,13 @@ Independientemente del método de virtualización elegido, el proyecto depende d
 
 ## Script de Instalación Automática (Opcional)
 
-Para agilizar la puesta en marcha, existe un script interactivo que orquesta la instalación y despliegue local de cualquiera de los tres métodos siguientes.
+Para agilizar la puesta en marcha, existe un script interactivo que orquesta la instalación y despliegue local de cualquiera de los tres métodos siguientes. Hay que tener en cuenta que para su uso en el entorno lcoal (sin docker ni vagrant) hace falta tener la base de datos ya creada. No obstante, agiliza mucho el proceso de desarrollo.
 
 ```bash
 ./weather_hub_manager.sh
 ````
 
-*Nota: Se recomienda leer los apartados siguientes para comprender en profundidad la arquitectura y los pasos técnicos que el script realiza.*
+*Nota: Se recomienda leer los apartados siguientes para comprender en profundidad la arquitectura y los pasos técnicos que el script realiza. Y ver las instrucciones de instalación de la base de datos*
 
 -----
 
@@ -83,11 +83,11 @@ sudo mysql_secure_installation
 Accede a la consola de MariaDB (`sudo mysql -u root -p`) usando la contraseña que acabas de definir y ejecuta:
 
 ```sql
-CREATE DATABASE weatherhub_db;
-CREATE DATABASE weatherhub_db_test;
+CREATE DATABASE uvlhubdb;
+CREATE DATABASE uvlhubdb_test;
 CREATE USER 'weatherhub_db_user'@'localhost' IDENTIFIED BY 'weatherhub_db_password';
-GRANT ALL PRIVILEGES ON weatherhub_db.* TO 'weatherhub_db_user'@'localhost';
-GRANT ALL PRIVILEGES ON weatherhub_db_test.* TO 'weatherhub_db_user'@'localhost';
+GRANT ALL PRIVILEGES ON uvlhubdb.* TO 'weatherhub_db_user'@'localhost';
+GRANT ALL PRIVILEGES ON uvlhubdb_test.* TO 'weatherhub_db_user'@'localhost';
 FLUSH PRIVILEGES;
 EXIT;
 ```
