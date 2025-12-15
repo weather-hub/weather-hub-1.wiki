@@ -14,7 +14,7 @@ Para consultar la síntesis del trabajo realizado y los datos fundamentales del 
 
 Para consultar la explicación funcional y arquitectónica del sistema, así como los componentes técnicos y su relación con otros subsistemas, acceda al siguiente documento:
 
-👉 **[Ir a la Descripción del Sistema](./Descripci%C3%B3n_Del_Sistema)**
+👉 **[Ir a la Descripción del Sistema](https://github.com/weather-hub/weather-hub-1/wiki/Descripci%C3%B3n-Del-Sistema)**
 
 -----
 
