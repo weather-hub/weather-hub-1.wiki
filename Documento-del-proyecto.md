@@ -22,7 +22,7 @@ Para consultar la explicación funcional y arquitectónica del sistema, así com
 
 Para consultar la metodología, el ciclo de vida, las herramientas de gestión de la configuración utilizadas y la política de ramas, acceda al siguiente documento:
 
-👉 **[Ir a Visión Global](./Visión Global)**
+👉 **[Ir a Visión Global](Visión Global)**
 
 Este apartado incluye a su vez los detalles específicos sobre:
 
