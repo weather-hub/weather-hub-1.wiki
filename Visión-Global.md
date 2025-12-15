@@ -94,7 +94,8 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
       * Los GitHub Actions ejecutan los tests automatizados para asegurar que el cambio de texto no rompe la compilación.
 5.  **Puesta en Producción:**
       * Al verificar que los Actions están en verde, se hace merge a `trunk` localmente y se sube (`git push origin trunk`).
-      * El sistema crea el tag (ej. `v1.0.1`), Render despliega la nueva versión y el título aparece corregido en la web.
+      * El sistema crea el tag (ej. `v1.0.1`)
+      * Render despliega la nueva versión con un github actiosn. Para preproducción si es en la rama trunk, y para producción si es main.
 
 > El paso a paso técnico de este ejemplo, incluyendo los comandos de consola exactos para el merge y la verificación de los actions, se detalla en:
 >
@@ -102,4 +103,4 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 
 ## 5.5. Conclusiones del Proceso
 
-Esta metodología de **validación remota previa al merge local** permite agilidad sin sacrificar calidad. El uso de scripts de pre-configuración asegura que todos los desarrolladores, independientemente de su entorno, cumplan con los mismos estándares de código antes incluso de subir sus cambios.
+Esta metodología de **validación remota previa al merge local** permite agilidad sin sacrificar calidad. El uso de scripts de pre-configuración asegura que todos los desarrolladores, independientemente de su entorno, cumplan con los mismos estándares de código antes incluso de subir sus cambios. Y mantiene la calidad metodológica y de código debido a que hace imposible mergear sin pasar test, sin buenos mensajes de commit, y sin haber formateado el código.
