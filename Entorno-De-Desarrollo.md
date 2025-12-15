@@ -14,10 +14,10 @@ Independientemente del método de virtualización elegido, el proyecto depende d
 
 ## 6.2. Script de Instalación Automática (Opcional)
 
-Para agilizar la puesta en marcha, existe un script interactivo que detecta el sistema operativo y orquesta la instalación de cualquiera de los tres métodos siguientes.
+Para agilizar la puesta en marcha, existe un script interactivo que orquesta la instalación y despliegue local de cualquiera de los tres métodos siguientes.
 
 ```bash
-./setup_environment.sh
+./weather_hub_manager.sh
 ````
 
 *Nota: Se recomienda leer los apartados siguientes para comprender en profundidad la arquitectura y los pasos técnicos que el script realiza.*
