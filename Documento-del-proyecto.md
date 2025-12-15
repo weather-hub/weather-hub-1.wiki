@@ -29,7 +29,7 @@ Este apartado incluye a su vez los detalles específicos sobre:
 ### 3.1. Entorno de Desarrollo
 
 Manual de instalación, versiones y scripts de automatización:
-👉 **[Ir al Entorno de Desarrollo](./Entorno_De_Desarrollo)**
+👉 **[Ir al Entorno de Desarrollo](https://github.com/weather-hub/weather-hub-1/wiki/Entorno-De-Desarrollo)**
 
 ### 3.2. Ejercicio de Propuesta de Cambio
 
