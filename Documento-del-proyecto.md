@@ -6,7 +6,7 @@ Este archivo actúa ahora como el **documento maestro (índice)**. Contiene dire
 
 Para consultar la síntesis del trabajo realizado y los datos fundamentales del proyecto, por favor acceda al siguiente documento:
 
-👉 **[Ir al Resumen Ejecutivo](./Resumen_Ejecutivo)**
+👉 **[Ir al Resumen Ejecutivo](https://github.com/weather-hub/weather-hub-1/wiki/Resumen-Ejecutivo)**
 
 -----
 
