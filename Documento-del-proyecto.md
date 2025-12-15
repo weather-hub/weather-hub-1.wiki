@@ -34,7 +34,7 @@ Manual de instalación, versiones y scripts de automatización:
 ### 3.2. Ejercicio de Propuesta de Cambio
 
 Ejemplo práctico paso a paso del ciclo de vida de una tarea:
-👉 **[Ir al Ejercicio de Propuesta de Cambio](./Ejercicio_Propuesta_De_Cambio)**
+👉 **[Ir al Ejercicio de Propuesta de Cambio](https://github.com/weather-hub/weather-hub-1/wiki/Ejercicio-De-Propuesta-De-Cambio)**
 
 -----
 
