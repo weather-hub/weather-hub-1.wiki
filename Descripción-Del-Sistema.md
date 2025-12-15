@@ -108,11 +108,10 @@ Cada versión se almacena como una entidad diferenciada, vinculada al dataset or
 
 Weather-Hub implementa un sistema de búsqueda avanzada que permite localizar datasets utilizando múltiples criterios combinables, entre ellos:
 
-- Texto libre en título o descripción.
-- Autor del dataset.
+- Texto libre para encontrar el dataset deseado por su título, , descripción o autor.
+- Tipo o categoría de la publicación.
 - Etiquetas o palabras clave.
 - Rangos de fechas.
-- Tipo o categoría del dataset.
 
 Esta funcionalidad mejora significativamente la usabilidad del sistema, permitiendo a los usuarios encontrar información relevante incluso en catálogos de gran tamaño.
 
