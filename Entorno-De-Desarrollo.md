@@ -140,7 +140,7 @@ flask run --host=0.0.0.0 --reload --debug
 
 -----
 
-## 6.4. Método B: Instalación con Docker
+## Método B: Instalación con Docker
 
 Este es el método preferido para mantener un entorno limpio, encapsulando la app y la BBDD en contenedores.
 
@@ -196,7 +196,7 @@ docker ps
 
 -----
 
-## 6.5. Método C: Instalación con Vagrant
+## Método C: Instalación con Vagrant
 
 Proporciona una máquina virtual (VM) Ubuntu completa y aislada, provisionada automáticamente con Ansible.
 
@@ -266,7 +266,7 @@ vagrant ssh
 
 -----
 
-## 6.6. Verificación del Sistema
+## Verificación del Sistema
 
 Independientemente del método utilizado, el entorno se considera operativo si:
 
