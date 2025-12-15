@@ -6,7 +6,7 @@ El ejercicio consiste en cambiar una palabra en la página de inicio de la aplic
 
 ---
 
-## 7.1. Escenario del Cambio
+## Escenario del Cambio
 
 Para contextualizar el trabajo, definimos los parámetros iniciales:
 
@@ -19,7 +19,7 @@ Para contextualizar el trabajo, definimos los parámetros iniciales:
 
 ---
 
-## 7.2. Paso 1: Gestión de la Tarea (GitHub Issues)
+##  Paso 1: Gestión de la Tarea (GitHub Issues)
 
 Todo trabajo comienza con la definición de la tarea para asegurar la trazabilidad.
 
@@ -44,7 +44,7 @@ Todo trabajo comienza con la definición de la tarea para asegurar la trazabilid
 
 ---
 
-## 7.3. Paso 2: Preparación del Entorno Local
+##  Paso 2: Preparación del Entorno Local
 
 Antes de tocar el código, preparamos nuestra máquina local.
 
@@ -66,7 +66,7 @@ Antes de tocar el código, preparamos nuestra máquina local.
 
 ---
 
-## 7.4. Paso 3: Implementación y Validación Local (Pre-commit)
+## Paso 3: Implementación y Validación Local (Pre-commit)
 
 Realizamos la modificación en el código fuente.
 
@@ -124,7 +124,7 @@ Realizamos la modificación en el código fuente.
 
 ---
 
-## 7.5. Paso 4: Validación Remota (CI)
+##  Paso 4: Validación Remota (CI)
 
 Una vez el cambio está commiteado en local, debemos validarlo contra la batería de tests en la nube.
 
@@ -148,7 +148,7 @@ Una vez el cambio está commiteado en local, debemos validarlo contra la baterí
 
 ---
 
-## 7.6. Paso 5: Integración (Merge Local)
+## Paso 5: Integración (Merge Local)
 
 A diferencia de otros flujos que usan Pull Requests en la plataforma, nuestra política exige **merge local** para mantener un historial lineal y controlado antes de subir a producción.
 
@@ -176,7 +176,7 @@ A diferencia de otros flujos que usan Pull Requests en la plataforma, nuestra po
 
 ---
 
-## 7.7. Paso 6: Despliegue Automático (CD)
+##  Paso 6: Despliegue Automático (CD)
 
 El push a `trunk` desencadena la fase final de la automatización.
 
@@ -196,7 +196,7 @@ El push a `trunk` desencadena la fase final de la automatización.
 
 ---
 
-## 7.8. Paso 7: Cierre y Limpieza
+##  Paso 7: Cierre y Limpieza
 
 Para mantener la higiene del proyecto:
 
