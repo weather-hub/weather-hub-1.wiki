@@ -1,4 +1,4 @@
-# 7. Ejercicio de Propuesta de Cambio
+
 
 Este apartado documenta un ciclo de desarrollo completo para ilustrar de forma práctica la política de gestión de la configuración y el flujo de trabajo del equipo **Weather Hub**.
 
@@ -188,7 +188,7 @@ El push a `trunk` desencadena la fase final de la automatización.
 
 2.  **Despliegue en Render:** La plataforma recibe la orden de desplegar la nueva versión inmediatamente.
 
-3.  **Verificación Final:** Accedemos a la URL de preproducción (`https://weather-hub-1-trunk.onrender.com`) y verificamos que el título ahora dice correctamente "Weather Hub".
+3.  **Verificación Final:** Accedemos a la URL de preproducción (`https://weather-hub-1-trunk.onrender.com`) y verificamos que el mensaje es más explícito.
 
     <p align="center">
       <img src="https://github.com/user-attachments/assets/69157ef0-0cba-46f8-9005-8a10829c66fb" alt="Verificación Render" />
