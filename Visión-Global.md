@@ -72,7 +72,7 @@ El equipo utiliza una política de ramas basada en `trunk` con ramas de corta du
 5.  **Integración y Despliegue:**
       * Se hace push de `trunk` actualizado.
       * Esto dispara nuevamente los Actions de CI. Al pasar, se genera automáticamente un **Tag** de versión.
-      * **Render** detecta el nuevo Tag y despliega a producción.
+      * **Render** detecta el nuevo Tag y despliega a preproducción.
 6.  **Cierre:** Se borra la rama y se cierra la Issue.
 
 ## 5.4. Ejemplo de Ciclo de Vida: Propuesta de Cambio
