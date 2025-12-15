@@ -44,7 +44,7 @@ A continuación, se presentan las métricas de esfuerzo y resultados del equipo.
 | **Cardesa, Juan** | 50     |    18   | 807      | ZZ      | #34, #29, #25, #28, #58, #30, #12, #4       | #77 (admin roles)  |  M              |
 | **Gómez, Oscar** | 50      | 20      | 5972      | ZZ      |    #49, #46, #47, #50, #51   | #89 (Two-factor authentication) | H              |
 | **Castilla, Alejandro** | 50      | 28      | 1004      | ZZ      | #6, #15, #14, #17, #20, #31, #33, #38, #39, #40, #45, #48      | #83 (advanced search) | M             |
-| **Regidor, Miguel** | 50      | 28      | 2094      | ZZ      | II      | [Descripción breve] | H/M/L              |
+| **Regidor, Miguel** | 50      | 28      | 2094      | ZZ      |   #37, #36, #43, #42, #24, #32, #23, #11    | #86 (Viewing versions of a dataset) | H            |
 | **Mir, Miguel** | 50      | 51      | 851    |   8    | II      | [Descripción breve] | H/M/L              |
 | **Martinez, Ignacio** | 50      | 17      | 824    | ZZ      | II      | [Descripción breve] | H/M/L              |
 | **TOTAL**               | **250** | **10728** | **tYY** | **tZZ** | **tII** | -                   | **H(X)/M(Y)/L(Z)** |
