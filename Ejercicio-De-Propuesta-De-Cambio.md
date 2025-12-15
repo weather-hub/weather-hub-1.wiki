@@ -191,8 +191,10 @@ El push a `trunk` desencadena la fase final de la automatización.
 3.  **Verificación Final:** Accedemos a la URL de preproducción (`https://weather-hub-1-trunk.onrender.com`) y verificamos que el mensaje es más explícito.
 
     <p align="center">
-      <img src="https://github.com/user-attachments/assets/69157ef0-0cba-46f8-9005-8a10829c66fb" alt="Verificación Render" />
+       <img alt="Verificación Render" src="https://github.com/user-attachments/assets/5c800062-7e57-47a1-933a-49973bf69d05" />
     </p>
+
+
 
 ---
 
