@@ -72,8 +72,8 @@ sudo mysql_secure_installation
   * **Enter current password for root:** *(Presiona Intro para ninguna)*
   * **Switch to unix\_socket authentication:** `Y`
   * **Change the root password?:** `Y`
-      * *New password:* `weather-hub-1_root_password`
-      * *Re-enter:* `weather-hub-1_root_password`
+      * *New password:* `uvlhubdb_root_password`
+      * *Re-enter:* `uvlhubdb_root_password`
   * **Remove anonymous users?:** `Y`
   * **Disallow root login remotely?:** `Y`
   * **Remove test database?:** `Y`
@@ -85,9 +85,9 @@ Accede a la consola de MariaDB (`sudo mysql -u root -p`) usando la contraseña q
 ```sql
 CREATE DATABASE uvlhubdb;
 CREATE DATABASE uvlhubdb_test;
-CREATE USER 'weatherhub_db_user'@'localhost' IDENTIFIED BY 'weatherhub_db_password';
+CREATE USER 'uvlhubdb_user'@'localhost' IDENTIFIED BY 'uvlhubdb_password';
 GRANT ALL PRIVILEGES ON uvlhubdb.* TO 'weatherhub_db_user'@'localhost';
-GRANT ALL PRIVILEGES ON uvlhubdb_test.* TO 'weatherhub_db_user'@'localhost';
+GRANT ALL PRIVILEGES ON uvlhubdb_test.* TO 'uvlhubdb_user'@'localhost';
 FLUSH PRIVILEGES;
 EXIT;
 ```
