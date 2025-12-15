@@ -92,7 +92,7 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 4.  **Validación CI:**
       * `git push origin task/correcion-titulo-home`.
       * Los GitHub Actions ejecutan los tests automatizados para asegurar que el cambio de texto no rompe la compilación.
-5.  **Puesta en Producción:**
+5.  **Puesta en Preproducción:**
       * Al verificar que los Actions están en verde, se hace merge a `trunk` localmente y se sube (`git push origin trunk`).
       * El sistema crea el tag (ej. `v1.0.1`)
       * Render despliega la nueva versión con un github actiosn. Para preproducción si es en la rama trunk, y para producción si es main.
@@ -100,6 +100,15 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 > El paso a paso técnico de este ejemplo, incluyendo los comandos de consola exactos para el merge y la verificación de los actions, se detalla en:
 >
 > 🚀 **[7. Ejercicio de Propuesta de Cambio](https://github.com/weather-hub/weather-hub-1/wiki/Ejercicio-De-Propuesta-De-Cambio)**
+
+## Paso a Producción:
+
+Para pasar el código de Trunk (preproducción) a Main (producción), se tienen definidas unas condiciones específicas:
+
+1. Un bug.
+2. Una funcionalidad completamente testeada.
+
+Al darse estas condiciones, simplemente se mergea trunk a main. Y se desencadenan los mismos workflows y si todo va bien, se envía a render para el despliegue automáticamente.
 
 ## 5.5. Conclusiones del Proceso
 
