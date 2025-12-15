@@ -1,7 +1,3 @@
-Aquí tienes el archivo `Documento-del-proyecto.md` reorganizado.
-
-Este archivo actúa ahora como el **documento maestro (índice)**. Contiene directamente los apartados obligatorios que pediste mantener (Indicadores, Integración, Conclusiones) y enlaza a los archivos externos que hemos ido generando para el resto de secciones, coincidiendo exactamente con la estructura de archivos que mostraste en la imagen (`.wiki`).
-
 # 1\. Resumen Ejecutivo
 
 Para consultar la síntesis del trabajo realizado y los datos fundamentales del proyecto, por favor acceda al siguiente documento:
