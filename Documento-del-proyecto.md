@@ -47,7 +47,7 @@ A continuación, se presentan las métricas de esfuerzo y resultados del equipo.
 | **Regidor, Miguel** | 50      | 28      | 2094      | 35      |   #37, #36, #43, #42, #24, #32, #23, #11    | #86 (Viewing versions of a dataset) | H            |
 | **Mir, Miguel** | 50      | 51      | 851    |   8    |   #19, #59, #56, #57, #61, #54, #52, #55, #18, #2, #1    | #104 (WI-newdataset) | H             |
 | **Martinez, Ignacio** | 50      | 17      | 824    | 13      | #53, #35, #9, #10, #26, #27     | #101 (comments on datasets), #90 (rate limiting on login) | L, L            |
-| **TOTAL**               | **250** | **162** | **11,552** | **tZZ** | **52** | -                   | **H(3)/M(2)/L(2)** |
+| **TOTAL**               | **250** | **162** | **11,552** | **143** | **52** | **7**                   | **H(3)/M(2)/L(2)** |
 
 **Leyenda:**
 
