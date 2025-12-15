@@ -2,27 +2,6 @@ Aquí tienes el archivo `Documento-del-proyecto.md` reorganizado.
 
 Este archivo actúa ahora como el **documento maestro (índice)**. Contiene directamente los apartados obligatorios que pediste mantener (Indicadores, Integración, Conclusiones) y enlaza a los archivos externos que hemos ido generando para el resto de secciones, coincidiendo exactamente con la estructura de archivos que mostraste en la imagen (`.wiki`).
 
------
-
-# Weather Hub - Documento del Proyecto
-
-| **Proyecto**        | **Weather Hub**                            |
-| :------------------ | :----------------------------------------- |
-| **Curso Académico** | 2024-2025                                  |
-| **Grupo**           | [INDICAR GRUPO: 1, 2 o 3] ([MAÑANA/TARDE]) |
-| **Repositorio**     | [Enlace al repositorio]                    |
-
-## Miembros del Equipo
-
-  * **[Apellidos, Nombre]** - [Email institucional]
-  * **[Apellidos, Nombre]** - [Email institucional]
-  * **[Apellidos, Nombre]** - [Email institucional]
-  * **[Apellidos, Nombre]** - [Email institucional]
-  * **[Apellidos, Nombre]** - [Email institucional]
-  * **[Apellidos, Nombre]** - [Email institucional]
-
------
-
 # 1\. Resumen Ejecutivo
 
 Para consultar la síntesis del trabajo realizado y los datos fundamentales del proyecto, por favor acceda al siguiente documento:
