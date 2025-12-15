@@ -153,6 +153,7 @@ Para mejorar la seguridad del sistema, se han incorporado mecanismos adicionales
 - **Límites de intentos de inicio de sesión**, con el objetivo de reducir riesgos asociados a ataques de fuerza bruta.
 - Validación de permisos en todas las operaciones críticas del backend.
 - Separación clara entre funcionalidades públicas y privadas.
+- Doble factor de autenticación.
 
 Estas medidas contribuyen a proteger tanto los datos almacenados como las cuentas de los usuarios.
 
