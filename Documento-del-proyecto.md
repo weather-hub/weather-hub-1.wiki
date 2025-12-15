@@ -45,9 +45,9 @@ A continuación, se presentan las métricas de esfuerzo y resultados del equipo.
 | **Gómez, Oscar** | 50      | 20      | 5972      | ZZ      |    #49, #46, #47, #50, #51   | #89 (Two-factor authentication) | H              |
 | **Castilla, Alejandro** | 50      | 28      | 1004      | ZZ      | #6, #15, #14, #17, #20, #31, #33, #38, #39, #40, #45, #48      | #83 (advanced search) | M             |
 | **Regidor, Miguel** | 50      | 28      | 2094      | ZZ      |   #37, #36, #43, #42, #24, #32, #23, #11    | #86 (Viewing versions of a dataset) | H            |
-| **Mir, Miguel** | 50      | 51      | 851    |   8    | II      | [Descripción breve] | H/M/L              |
-| **Martinez, Ignacio** | 50      | 17      | 824    | ZZ      | II      | [Descripción breve] | H/M/L              |
-| **TOTAL**               | **250** | **10728** | **tYY** | **tZZ** | **tII** | -                   | **H(X)/M(Y)/L(Z)** |
+| **Mir, Miguel** | 50      | 51      | 851    |   8    |   #19, #59, #56, #57, #61, #54, #52, #55, #18, #2, #1    | #104 (WI-newdataset) | H             |
+| **Martinez, Ignacio** | 50      | 17      | 824    | ZZ      | #53, #35, #9, #10, #26, #27     | #101 (comments on datasets), #90 (rate limiting on login) | L, L            |
+| **TOTAL**               | **250** | **10728** | **tYY** | **tZZ** | **52** | -                   | **H(3)/M(2)/L(2)** |
 
 **Leyenda:**
 
