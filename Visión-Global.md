@@ -79,7 +79,7 @@ El equipo utiliza una política de ramas basada en `trunk` con ramas de corta du
 
 Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo el ciclo.
 
-**Escenario:** Se detecta un error tipográfico en el título de la página principal ("Bienvenido a Wheater Hub" en lugar de "Weather Hub").
+**Escenario:** Se detecta que el mensaje de 404 Not found es poco explícito.
 
 ### Abordaje del ciclo completo:
 
