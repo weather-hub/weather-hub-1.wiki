@@ -1,13 +1,13 @@
 
-# 5\. Visión Global del Proceso de Desarrollo
+# Visión Global del Proceso de Desarrollo
 
 Este apartado detalla la metodología, el ciclo de vida del software y las herramientas de gestión de la configuración utilizadas durante la construcción de **Weather Hub**. El proceso se ha diseñado bajo los principios de **Integración Continua (CI)** y **Despliegue Continuo (CD)**, priorizando la validación automática y una política de ramas estricta gestionada mediante fusiones locales (*local merges*).
 
-## 5.1. Metodología y Gestión del Trabajo
+## Metodología y Gestión del Trabajo
 
 El desarrollo se centraliza en GitHub, donde se gestiona la trazabilidad completa desde la definición del requisito hasta su puesta en producción.
 
-### 5.1.1. Taxonomía de Tareas (GitHub Issues)
+###  Taxonomía de Tareas (GitHub Issues)
 
 Ningún cambio se realiza en el código sin una **Issue** asociada. Utilizamos las Templates configuradas en el repositorio para categorizar el trabajo:
 
@@ -20,7 +20,7 @@ Para la organización, aplicamos una taxonomía estricta de **Labels** (Etiqueta
   * **Tipos:** `Bug`, `Feature`, `Task` (mantenimiento).
   * **Etiquetas clave:** `documentation`, `fix`, `hard`/`medium`/`low` (dificultad/prioridad), `incidence`, `test`, `planned`/`unplanned`.
 
-### 5.1.2. Flujo de Estados
+###  Flujo de Estados
 
 El progreso se visualiza en el **GitHub Project Board** con los siguientes estados:
 
@@ -28,7 +28,7 @@ El progreso se visualiza en el **GitHub Project Board** con los siguientes estad
 2.  **In Progress:** Desarrollo activo (rama creada).
 3.  **Done:** Tarea completada, mergeada en `trunk` y desplegada.
 
-## 5.2. Herramientas y Entorno Tecnológico
+##  Herramientas y Entorno Tecnológico
 
 Hemos orquestado un ecosistema de herramientas que automatizan la calidad del código. Destaca el uso de scripts propios para la configuración del entorno.
 
@@ -43,11 +43,11 @@ Hemos orquestado un ecosistema de herramientas que automatizan la calidad del c�
 > Para detalles sobre cómo ejecutar el script de configuración y preparar el entorno, consulte:
 > 👉 **[6. Entorno de Desarrollo e Instalación](https://github.com/weather-hub/weather-hub-1/wiki/Entorno-De-Desarrollo)**
 
-## 5.3. Estrategia de Ramas y Ciclo de Vida del Código
+##  Estrategia de Ramas y Ciclo de Vida del Código
 
 El equipo utiliza una política de ramas basada en `trunk` con ramas de corta duración y fusiones locales. **No se utilizan Pull Requests** para la integración, sino que se valida la rama de feature remotamente antes de realizar el merge localmente.
 
-### 5.3.1. Política de Branching
+###  Política de Branching
 
   * **Rama Principal:** `trunk`.
   * **Ramas de Trabajo:** Deben crearse siempre desde `trunk` y seguir la nomenclatura estricta (fallaría cualquier intento de mergear a la rama trunk si no se siguieran esos nombres debido a la protección de ramas):
@@ -55,7 +55,7 @@ El equipo utiliza una política de ramas basada en `trunk` con ramas de corta du
       * `task/nombre-descriptivo-tarea`
 
 
-### 5.3.2. Flujo de Trabajo Detallado (Workflow)
+###  Flujo de Trabajo Detallado (Workflow)
 
 1.  **Inicio:** Se asigna la Issue y se mueve a "In Progress". Se crea la rama localmente.
 2.  **Desarrollo y Pre-commit:**
@@ -75,7 +75,7 @@ El equipo utiliza una política de ramas basada en `trunk` con ramas de corta du
       * **Render** detecta el nuevo Tag y despliega a preproducción.
 6.  **Cierre:** Se borra la rama y se cierra la Issue.
 
-## 5.4. Ejemplo de Ciclo de Vida: Propuesta de Cambio
+##  Ejemplo de Ciclo de Vida: Propuesta de Cambio
 
 Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo el ciclo.
 
@@ -110,6 +110,6 @@ Para pasar el código de Trunk (preproducción) a Main (producción), se tienen 
 
 Al darse estas condiciones, simplemente se mergea trunk a main. Y se desencadenan los mismos workflows y si todo va bien, se envía a render para el despliegue automáticamente.
 
-## 5.5. Conclusiones del Proceso
+##  Conclusiones del Proceso
 
 Esta metodología de **validación remota previa al merge local** permite agilidad sin sacrificar calidad. El uso de scripts de pre-configuración asegura que todos los desarrolladores, independientemente de su entorno, cumplan con los mismos estándares de código antes incluso de subir sus cambios. Y mantiene la calidad metodológica y de código debido a que hace imposible mergear sin pasar test, sin buenos mensajes de commit, y sin haber formateado el código.
