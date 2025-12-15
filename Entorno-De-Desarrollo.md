@@ -1,5 +1,5 @@
 
-## 6.1. Herramientas y Versiones Base
+## Herramientas y Versiones Base
 
 Independientemente del método de virtualización elegido, el proyecto depende de las siguientes versiones base para su correcto funcionamiento en sistemas **Ubuntu 22.04 LTS** o superior:
 
@@ -12,7 +12,7 @@ Independientemente del método de virtualización elegido, el proyecto depende d
 
 ---
 
-## 6.2. Script de Instalación Automática (Opcional)
+## Script de Instalación Automática (Opcional)
 
 Para agilizar la puesta en marcha, existe un script interactivo que orquesta la instalación y despliegue local de cualquiera de los tres métodos siguientes.
 
@@ -24,7 +24,7 @@ Para agilizar la puesta en marcha, existe un script interactivo que orquesta la 
 
 -----
 
-## 6.3. Método A: Instalación Manual (Nativa)
+## Método A: Instalación Manual (Nativa)
 
 Este método ofrece el mayor rendimiento al ejecutarse directamente sobre el hardware del host, pero requiere una configuración más minuciosa de los servicios del sistema.
 
