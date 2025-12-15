@@ -84,17 +84,17 @@ Para ilustrar este proceso, proponemos un cambio mínimo pero que recorre todo e
 ### Abordaje del ciclo completo:
 
 1.  **Gestión:** Se crea una Issue tipo `Bug` con label `fix` y `low`. Se mueve a **In Progress**.
-2.  **Rama:** Se crea la rama `task/correcion-titulo-home`.
+2.  **Rama:** Se crea la rama `task/fix-notfound-message`.
 3.  **Cambio y Validación Local:**
-      * Se corrige el texto en el archivo `base_template.html`.
+      * Se corrige el texto en el archivo `app/templates/404.html`.
       * Al intentar hacer commit, el sistema de **pre-commit** configurado verifica que no haya errores de sintaxis.
-      * Commit: `fix: corregir typo en título principal`.
+      * Commit: `fix: corregir mensaje not found`.
 4.  **Validación CI:**
-      * `git push origin task/correcion-titulo-home`.
+      * `git push origin task/fix-notfound-message`. Quizás falla, pero inmediatamente git propone el comando correcto
       * Los GitHub Actions ejecutan los tests automatizados para asegurar que el cambio de texto no rompe la compilación.
 5.  **Puesta en Preproducción:**
       * Al verificar que los Actions están en verde, se hace merge a `trunk` localmente y se sube (`git push origin trunk`).
-      * El sistema crea el tag (ej. `v1.0.1`)
+      * El sistema crea el tag (ej. `v*.`)
       * Render despliega la nueva versión con un github actiosn. Para preproducción si es en la rama trunk, y para producción si es main.
 
 > El paso a paso técnico de este ejemplo, incluyendo los comandos de consola exactos para el merge y la verificación de los actions, se detalla en:
