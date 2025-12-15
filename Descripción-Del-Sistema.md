@@ -4,10 +4,6 @@ Weather-Hub es una plataforma web de código abierto diseñada para centralizar,
 
 La plataforma surge como una evolución de un proyecto previo, transformándose en un *hub* genérico de datasets meteorológicos. Esta conversión ha permitido ampliar el alcance funcional del sistema, dotándolo de capacidades avanzadas de búsqueda, control de acceso, versionado y colaboración. Weather-Hub promueve principios de ciencia abierta y reutilización de datos, proporcionando un entorno organizado, trazable y escalable.
 
-El repositorio principal del sistema se encuentra disponible en GitHub:
-
-- Repositorio: https://github.com/weather-hub/weather-hub-1
-
 Asimismo, el sistema cuenta con entornos de despliegue diferenciados para producción y desarrollo, lo que facilita la validación de nuevas funcionalidades antes de su publicación definitiva.
 
 ---
