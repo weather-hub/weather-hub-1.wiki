@@ -1,166 +1,277 @@
 
+## 6.1. Herramientas y Versiones Base
 
-### 6\. Entorno de Desarrollo
-
-El desarrollo de **Weather Hub** (UVLHub) se sustenta en un stack tecnológico robusto y estandarizado, diseñado para garantizar la reproducibilidad del entorno entre los distintos miembros del equipo. El sistema base está construido sobre **Python 3.12** utilizando **Flask** como framework web y **MariaDB** como sistema de gestión de bases de datos relacional.
-
-Para mitigar los clásicos problemas de discrepancia de configuraciones ("en mi máquina funciona"), el equipo ha habilitado tres estrategias de despliegue en local: **Instalación Manual (nativa)**, **Docker** y **Vagrant**. Además, para agilizar la puesta en marcha, se ha desarrollado un **script interactivo de instalación** que orquesta estos procesos.
-
-A continuación, se detallan los requisitos, versiones y procedimientos para cada modalidad.
-
-#### 6.1. Herramientas y Versiones Base
-
-Independientemente del método de virtualización elegido, el proyecto depende de las siguientes versiones base para su correcto funcionamiento en sistemas Ubuntu 22.04 LTS o superior:
+Independientemente del método de virtualización elegido, el proyecto depende de las siguientes versiones base para su correcto funcionamiento en sistemas **Ubuntu 22.04 LTS** o superior:
 
 | Componente   | Versión Recomendada | Función                                                       |
 | :----------- | :------------------ | :------------------------------------------------------------ |
-| **Python**   | 3.12+               | Lenguaje de programación principal.                           |
-| **MariaDB**  | 10.6+               | Base de datos relacional.                                     |
-| **Flask**    | 3.x                 | Framework web (Backend).                                      |
+| **Python** | 3.12+               | Lenguaje de programación principal.                           |
+| **MariaDB** | 10.6+               | Base de datos relacional.                                     |
+| **Flask** | 3.x                 | Framework web (Backend).                                      |
 | **Rosemary** | Custom CLI          | Herramienta propia de gestión del ciclo de vida del proyecto. |
-| **Docker**   | Latest              | Contenerización (opcional).                                   |
-| **Vagrant**  | Latest              | Virtualización completa (opcional).                           |
 
-#### 6.2. Automatización: Script de Instalación Interactivo
+---
 
-Con el objetivo de reducir la curva de entrada para nuevos desarrolladores, el equipo ha implementado un script de bash interactivo localizado en la raíz del proyecto. Este script detecta el sistema operativo, verifica dependencias y guía al usuario para configurar el entorno deseado (Docker, Local o Vagrant) automáticamente.
+## 6.2. Script de Instalación Automática (Opcional)
 
-Para ejecutarlo:
+Para agilizar la puesta en marcha, existe un script interactivo que detecta el sistema operativo y orquesta la instalación de cualquiera de los tres métodos siguientes.
 
 ```bash
 ./setup_environment.sh
-```
+````
 
-*Nota: Aunque se recomienda el uso del script, a continuación se documentan los pasos técnicos detallados de cada método para garantizar la comprensión profunda de la arquitectura del sistema.*
+*Nota: Se recomienda leer los apartados siguientes para comprender en profundidad la arquitectura y los pasos técnicos que el script realiza.*
 
 -----
 
-#### 6.3. Método A: Instalación Manual (Nativa en Linux)
+## 6.3. Método A: Instalación Manual (Nativa)
 
 Este método ofrece el mayor rendimiento al ejecutarse directamente sobre el hardware del host, pero requiere una configuración más minuciosa de los servicios del sistema.
 
-**1. Preparación del Sistema y Repositorio**
-Primero, es necesario actualizar los índices del sistema y clonar el repositorio correspondiente al fork del equipo (evitando el repositorio oficial `diverso-lab` para asegurar que se trabaja sobre la versión académica):
+### 1\. Preparación del Sistema
+
+Actualiza los índices del sistema e instala las herramientas necesarias para entornos virtuales Python.
 
 ```bash
 sudo apt update -y && sudo apt upgrade -y
-git clone git@github.com:[USUARIO]/uvlhub_practicas.git
-cd uvlhub_practicas
+sudo apt install python3.12-venv -y
 ```
 
-**2. Configuración de la Base de Datos (MariaDB)**
-La persistencia de datos es crítica. Se instala el servicio y se asegura mediante `mysql_secure_installation`, estableciendo políticas de seguridad como la deshabilitación del login remoto de root y la eliminación de bases de datos de prueba.
+### 2\. Clonado del Repositorio
 
-Posteriormente, se crean la base de datos y el usuario con privilegios específicos:
+> **¿Eres estudiante de la asignatura EGC?**
+> Recuerda clonar tu *fork* propio derivado del repositorio de la asignatura para realizar las prácticas, en lugar del oficial `diverso-lab`.
+
+```bash
+# Opción Estudiantes (Recomendada para prácticas)
+git clone git@github.com:[TU_USUARIO]/uvlhub_practicas.git
+cd uvlhub_practicas
+
+# Opción Oficial (Solo referencia)
+# git clone [https://github.com/diverso-lab/uvlhub.git](https://github.com/diverso-lab/uvlhub.git)
+# cd uvlhub
+```
+
+### 3\. Configuración de la Base de Datos (MariaDB)
+
+**3.1. Instalación del servicio**
+Si ya tienes MariaDB instalado (ej. en la VM de la asignatura), salta al paso de configuración.
+
+```bash
+sudo apt install mariadb-server -y
+sudo systemctl start mariadb
+```
+
+**3.2. Configuración de seguridad**
+Ejecuta el script de seguridad y responde con los valores recomendados a continuación:
+
+```bash
+sudo mysql_secure_installation
+```
+
+  * **Enter current password for root:** *(Presiona Intro para ninguna)*
+  * **Switch to unix\_socket authentication:** `Y`
+  * **Change the root password?:** `Y`
+      * *New password:* `uvlhubdb_root_password`
+      * *Re-enter:* `uvlhubdb_root_password`
+  * **Remove anonymous users?:** `Y`
+  * **Disallow root login remotely?:** `Y`
+  * **Remove test database?:** `Y`
+  * **Reload privilege tables now?:** `Y`
+
+**3.3. Creación de Bases de Datos y Usuarios**
+Accede a la consola de MariaDB (`sudo mysql -u root -p`) usando la contraseña que acabas de definir y ejecuta:
 
 ```sql
 CREATE DATABASE uvlhubdb;
 CREATE DATABASE uvlhubdb_test;
 CREATE USER 'uvlhubdb_user'@'localhost' IDENTIFIED BY 'uvlhubdb_password';
 GRANT ALL PRIVILEGES ON uvlhubdb.* TO 'uvlhubdb_user'@'localhost';
+GRANT ALL PRIVILEGES ON uvlhubdb_test.* TO 'uvlhubdb_user'@'localhost';
 FLUSH PRIVILEGES;
+EXIT;
 ```
 
-**3. Configuración del Entorno Python y Dependencias**
-El proyecto utiliza un entorno virtual (`venv`) para aislar las dependencias. Es crucial la instalación de **Rosemary**, nuestra herramienta CLI de gestión. Se instala en **modo editable (`-e`)**, lo que permite que cualquier cambio en el código de la herramienta se refleje inmediatamente sin necesidad de reinstalar.
+### 4\. Configuración del Entorno de la Aplicación
+
+**4.1. Variables de Entorno**
+Copia la plantilla base para generar tu archivo de configuración local:
 
 ```bash
-# Crear entorno y activar
+cp .env.local.example .env
+```
+
+**4.2. Ignorar módulo Webhook**
+El módulo `webhook` solo es necesario en producción/Docker. Para evitar errores en local, lo excluimos de la carga inicial:
+
+```bash
+echo "webhook" > .moduleignore
+```
+
+### 5\. Dependencias Python y Rosemary
+
+Creamos el entorno virtual, actualizamos `pip` e instalamos el proyecto en **modo editable**. Esto último es crucial para que los cambios en la herramienta CLI **Rosemary** se apliquen sin reinstalar.
+
+```bash
 python3.12 -m venv venv
 source venv/bin/activate
 
-# Instalar dependencias y Rosemary
 pip install --upgrade pip
 pip install -r requirements.txt
 pip install -e ./
 ```
 
-**4. Despliegue de la Aplicación**
-Finalmente, se configuran las variables de entorno (copiando `.env.local.example`), se ignoran módulos innecesarios para desarrollo local (como `webhook`) y se puebla la base de datos:
+*Verificación: Ejecuta `rosemary` en la terminal para ver la lista de comandos disponibles.*
+
+### 6\. Ejecución y Despliegue
+
+Aplica las migraciones, puebla la base de datos con datos de prueba (seeds) y levanta el servidor de desarrollo.
 
 ```bash
-flask db upgrade      # Aplicar migraciones
-rosemary db:seed      # Poblar con datos de prueba (Seeds)
+flask db upgrade
+rosemary db:seed
 flask run --host=0.0.0.0 --reload --debug
 ```
 
-El servidor estará disponible en `http://localhost:5000`.
+  * **Acceso:** `http://localhost:5000`
+  * **--host=0.0.0.0:** Permite acceso desde red externa.
+  * **--reload:** Reinicia el servidor al detectar cambios en el código.
+  * **--debug:** Muestra errores detallados en el navegador.
 
 -----
 
-#### 6.4. Método B: Instalación con Docker (Contenerización)
+## 6.4. Método B: Instalación con Docker
 
-Este es el método preferido para mantener un entorno limpio, ya que encapsula tanto la aplicación como la base de datos en contenedores aislados, eliminando conflictos de versiones en el sistema operativo anfitrión.
+Este es el método preferido para mantener un entorno limpio, encapsulando la app y la BBDD en contenedores.
 
-**Requisitos previos:** Tener instalado Docker Engine y Docker Compose.
+**Requisitos:** Docker Engine y Docker Compose instalados.
 
-**Procedimiento:**
+### 1\. Configuración del Entorno
 
-1.  **Variables de Entorno:** Se configura el fichero `.env` a partir de la plantilla específica para Docker:
+Utiliza la plantilla específica para Docker:
+
+```bash
+cp .env.docker.example .env
+```
+
+### 2\. Ejecución de Contenedores
+
+Levanta los servicios definidos en el archivo de desarrollo en segundo plano (`-d`):
+
+```bash
+docker compose -f docker/docker-compose.dev.yml up -d
+```
+
+### 3\. Verificación
+
+Comprueba que los contenedores están activos:
+
+```bash
+docker ps
+```
+
+  * **Acceso:** `http://localhost` (Puerto 80)
+
+### 4\. Gestión del Ciclo de Vida
+
+  * **Detener contenedores:**
 
     ```bash
-    cp .env.docker.example .env
+    docker compose -f docker/docker-compose.dev.yml down
     ```
 
-2.  **Orquestación de Contenedores:** Utilizamos `docker-compose` apuntando al fichero de desarrollo (`docker-compose.dev.yml`). Esto levanta los servicios en segundo plano (`-d`):
-
-    ```bash
-    docker compose -f docker/docker-compose.dev.yml up -d
-    ```
-
-    Si se realizan cambios en los `Dockerfile` o en la configuración, es necesario reconstruir las imágenes añadiendo el flag `--build`.
-
-3.  **Gestión del Ciclo de Vida:**
-    Para detener el entorno y asegurar que no queden volúmenes huérfanos (que podrían mantener configuraciones de base de datos antiguas y causar conflictos), utilizamos:
+  * **Detener y eliminar volúmenes (Limpieza total):**
+    *Útil para reiniciar la base de datos desde cero si hay conflictos.*
 
     ```bash
     docker compose -f docker/docker-compose.dev.yml down -v
     ```
 
-El sistema estará accesible directamente en el puerto 80 (`http://localhost`) gracias a la configuración del proxy inverso interno de los contenedores.
+  * **Reconstruir imágenes:**
+    *Necesario tras modificar `Dockerfile` o configuración.*
+
+    ```bash
+    docker compose -f docker/docker-compose.dev.yml up -d --build
+    ```
 
 -----
 
-#### 6.5. Método C: Instalación con Vagrant (Virtualización Completa)
+## 6.5. Método C: Instalación con Vagrant
 
-Para los miembros del equipo que requieren un aislamiento total o que no utilizan Linux nativamente, Vagrant proporciona una máquina virtual (VM) Ubuntu completa pre-provisionada con **Ansible**.
+Proporciona una máquina virtual (VM) Ubuntu completa y aislada, provisionada automáticamente con Ansible.
 
-**Precauciones Iniciales:**
-Debido a la sensibilidad de Vagrant con los permisos de archivos sincronizados, es imperativo eliminar carpetas generadas localmente antes de iniciar la máquina para evitar conflictos de montaje:
+**Requisitos:** Vagrant, Ansible y VirtualBox instalados.
+
+### 1\. Limpieza Preventiva (Importante)
+
+> **¡Precaución\!** Vagrant es sensible a permisos de archivos preexistentes. Antes de iniciar, elimina las siguientes carpetas si se generaron localmente para evitar conflictos de montaje:
 
 ```bash
-rm -r uploads rosemary.egg-info app.log*
+rm -r uploads
+rm -r rosemary.egg-info
+rm app.log*
 ```
 
-**Procedimiento:**
+### 2\. Inicio y Aprovisionamiento
 
-1.  **Inicialización:** Todas las operaciones se realizan desde el directorio `vagrant/`.
+Todas las operaciones de Vagrant deben ejecutarse **dentro de la carpeta `vagrant/`**.
+
+```bash
+cd vagrant
+cp .env.vagrant.example .env
+vagrant up
+```
+
+*El comando `vagrant up` descargará la imagen, creará la VM e instalará todas las dependencias automáticamente.*
+
+  * **Acceso Web:** `http://localhost:5000`
+
+### 3\. Operación dentro de la VM
+
+Para ejecutar comandos de mantenimiento (como `rosemary` o scripts de Python), debes conectarte vía SSH:
+
+```bash
+vagrant ssh
+# Para salir de la consola de la VM: exit
+```
+
+### 4\. Gestión del Ciclo de Vida
+
+  * **Reprovisionar (Si la VM está encendida):**
+    Úsalo si has hecho cambios en la configuración y necesitas reaplicarlos.
 
     ```bash
-    cd vagrant
-    cp .env.vagrant.example .env
-    vagrant up
+    vagrant up --provision
     ```
 
-    El comando `vagrant up` descarga la imagen base, crea la VM y ejecuta los playbooks de Ansible que instalan automáticamente MariaDB, Python y las dependencias necesarias.
-
-2.  **Acceso y Operación:**
-    Para interactuar con la aplicación (ejecutar comandos de `rosemary` o scripts de mantenimiento), se debe acceder mediante SSH a la máquina virtual:
+  * **Reiniciar y Reprovisionar:**
 
     ```bash
-    vagrant ssh
+    vagrant reload --provision
     ```
 
-    Si la máquina virtual requiere reprovisionamiento (por cambios en la configuración del sistema), se utiliza `vagrant reload --provision`.
+  * **Apagar la VM:**
+
+    ```bash
+    vagrant halt
+    ```
+
+  * **Destruir la VM (Eliminación total):**
+    Para eliminar la máquina y sus metadatos (limpieza profunda).
+
+    ```bash
+    vagrant destroy
+    rm -r .vagrant
+    ```
 
 -----
 
-#### 6.6. Verificación del Sistema
+## 6.6. Verificación del Sistema
 
-Independientemente del método utilizado, el criterio de éxito para confirmar que el entorno de desarrollo está operativo incluye:
+Independientemente del método utilizado, el entorno se considera operativo si:
 
-1.  **Acceso Web:** La interfaz de usuario carga correctamente en el navegador (`localhost`).
-2.  **Integridad de Datos:** Los datos de prueba (seeds) son visibles en la aplicación.
-3.  **CLI Operativo:** El comando `rosemary` responde en la terminal listando las opciones disponibles.
+1.  **Acceso Web:** La interfaz carga en el navegador (`localhost` o `localhost:5000`).
+2.  **Datos:** Los datos de prueba (seeds) son visibles en la aplicación.
+3.  **CLI:** El comando `rosemary` responde correctamente en la terminal (o dentro del contenedor/VM).
 
-Esta flexibilidad en el entorno de desarrollo ha permitido que todos los miembros del equipo, independientemente de su hardware o sistema operativo base, contribuyan al código de forma efectiva y sin fricciones de configuración.
+<!-- end list -->
